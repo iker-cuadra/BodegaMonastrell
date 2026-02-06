@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nuestros vinos | Bodega Monastrell</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Bodega Monastrell</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="quienes-somos.html">Quiénes somos</a>
+            <a href="nuestros-vinos.html" class="active">Nuestros vinos</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="donde-encontrarnos.html">Dónde Degustar</a>
+            <a href="actualidad.html">Actualidad</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Nuestros Vinos</h2>
+
+        <!-- CARRITO -->
+        <div class="cart">
+            <h3>🧺 Cesta de la compra</h3>
+
+            <p><strong>Total:</strong> <span id="cart-total">0.00</span> €</p>
+
+            <!-- LISTA de productos -->
+            <ul id="cart-items" class="cart-items"></ul>
+
+            <div class="cart-actions">
+                <button id="clear-cart" type="button">Vaciar</button>
+                <button id="buy-cart" type="button">Comprar</button>
+            </div>
+        </div>
+
+        <div class="vinos-grid">
+
+            <!-- 1) VALCHÉ 2016 -->
+            <div class="vino">
+                <img src="img/valché_letras.jpg" class="vino-logo">
+                <img src="img/valche_nuevo.jpg" class="vino-botella">
+
+                <p>
+                    Vino tinto de crianza y gran clase, mono varietal monastrell.
+                    Maduro, estructurado, complejo y sabroso.
+                </p>
+
+                <p>
+                    Envejecido 12 meses en barrica de roble francés y un año en botella.
+                    Vino de guarda que seguirá evolucionando.
+                </p>
+
+                <strong>Añada: 2016 ORGANIC</strong><br>
+                <a href="nota_de_cata_valche_2016.pdf" target="_blank" class="notas-de-cata">Nota de cata</a>
+                <p class="precio">Precio: 18€</p>
+
+                <button class="btn-carrito add-to-cart"
+                    data-id="valche-2016"
+                    data-name="Valché 2016"
+                    data-price="18"
+                    type="button">
+                    🛒 Añadir al carrito
+                </button>
+            </div>
+
+            <!-- 2) VALCHÉ 2007 -->
+            <div class="vino">
+                <img src="img/valche_bueno.jpg" class="vino-logo">
+                <img src="img/valche_2006.jpg" class="vino-botella">
+
+                <p>
+                    Vino tinto de crianza y gran clase, mono varietal monastrell.
+                    Maduro, estructurado, complejo y sabroso.
+                </p>
+
+                <p>
+                    Envejecido 12 meses en barrica de roble francés y un año en botella.
+                    Vino de guarda que seguirá evolucionando.
+                </p>
+
+                <strong>Añada a la venta: 2007</strong><br>
+                <a href="nota_de_cata_valche_2007.pdf" target="_blank" class="notas-de-cata">Nota de cata</a>
+                <p class="precio">Precio: 18€</p>
+
+                <button class="btn-carrito add-to-cart"
+                    data-id="valche-2007"
+                    data-name="Valché 2007"
+                    data-price="18"
+                    type="button">
+                    🛒 Añadir al carrito
+                </button>
+            </div>
+
+            <!-- 3) CHAVEO 2018 -->
+            <div class="vino">
+                <img src="img/chaveo.jpg" class="vino-logo">
+                <img src="img/chaveo_nuevo.jpg" class="vino-botella">
+
+                <p>Monastrell 100% procedente de una selección de parcelas situadas en el VALLE DEL ACENICHE.</p>
+                <p>
+                    Vino con una crianza de 8 meses, en roble francés de distintas capacidades y tonelerías,
+                    también hay algunas barricas de varios usos.
+                    Vino que sorprende por su frescura a la vez que tiene un marcado carácter mediterráneo, muy
+                    elegante y original.
+                </p>
+
+                <strong>Añada a la venta: 2018 ORGANIC</strong><br>
+                <a href="nota_de_cata_chaveo_2018___.pdf" target="_blank" class="notas-de-cata">Nota de cata</a>
+                <p class="precio">Precio: 18€</p>
+
+                <button class="btn-carrito add-to-cart"
+                    data-id="chaveo-2018"
+                    data-name="Chaveo 2018"
+                    data-price="18"
+                    type="button">
+                    🛒 Añadir al carrito
+                </button>
+            </div>
+
+            <!-- 4) ALMUDÍ PETIT VERDOT 2017 -->
+            <div class="vino">
+                <img src="img/logo_almudi.jpg" class="vino-logo1">
+                <img src="img/almudi_botella.jpg" class="vino-botella">
+
+                <p>
+                    Vino tinto procedente de nuestro viñedo de Petit Verdot en ecológico certificado, en la parcela
+                    del Almudí-Pradillo a 880 metros de altitud, dentro del Valle del Aceniche.
+                </p>
+                <p>Pasa 12 meses en barricas de roble francés Allier.</p>
+
+                <strong>Añada a la venta: 2017 Petit Verdot ORGANIC</strong><br>
+                <a href="nota_de_cata_almudi_pv_organic_2017_________.pdf" target="_blank" class="notas-de-cata">
+                    Nota de cata
+                </a>
+                <p class="precio">Precio: 18€</p>
+
+                <button class="btn-carrito add-to-cart"
+                    data-id="almudi-petitverdot-2017"
+                    data-name="Almudí Petit Verdot 2017"
+                    data-price="18"
+                    type="button">
+                    🛒 Añadir al carrito
+                </button>
+            </div>
+
+            <!-- 5) ALMUDÍ 2017 -->
+            <div class="vino">
+                <img src="img/almudi_ORGANIC__logo.jpg" class="vino-logo">
+                <img src="img/almudi_otro.jpg" class="vino-botella">
+
+                <p>
+                    ALMUDI es un vino con una crianza de 6 meses en roble francés Allier, elaborado con uva de
+                    viñedos propios ubicados en el Valle del Aceniche, 90% monastrell y 10% petit verdot, de un
+                    viñedo que casi alcanza los 900 metros de altitud.
+                </p>
+                <p>
+                    Es un vino serio, complejo, muy mediterráneo y con una calidad difícil de encontrar en vinos de
+                    su precio.
+                </p>
+
+                <strong>Añada a la venta: 2017 ORGANIC</strong><br>
+                <a href="nota_de_cata_almudi_18_bueno.pdf" target="_blank" class="notas-de-cata">Nota de cata</a>
+                <p class="precio">Precio: 18€</p>
+
+                <button class="btn-carrito add-to-cart"
+                    data-id="almudi-2017"
+                    data-name="Almudí 2017"
+                    data-price="18"
+                    type="button">
+                    🛒 Añadir al carrito
+                </button>
+            </div>
+
+            <div class="vino">
+                <p>La enología básica de nuestros vinos tintos sigue este proceso de elaboración:<br>
+                    Realizamos una cuidada selección en las parcelas antes de la vendimia manual. Transporte, a
+                    corta distancia, en palots de 160kg. Estancia en cámara frigorífica a 0ºC antes de la entrada de
+                    uva en bodega, a través de mesa de selección.<br> Despalillado sin estrujar. El grano entero
+                    entra en depósitos inox de fermentación de 8Tm, donde se fermenta a Tªcontrolada de 26-27ºC.
+                    Tiempo total de contacto con los hollejos entre 20 y 40 días.</p>
+                <p>Tras la fermentación alcohólica, el inicio de la fermentación maloláctica se realiza en depósitos
+                    inox y el final en barricas nuevas de roble de grano fino, bosques Allier y de roble húngaro. En
+                    las mismas barricas, los vinos permanecen distintos tiempos de crianza y en contacto con las
+                    lías, entre 6 y 24 meses. La crianza continúa en botella, generalmente, por otros 12 meses antes
+                    de etiquetar las botellas y salir al mercado.</p>
+                <p>La bodegaMONASTRELL cuida tanto sus vinos como la presentación y la imagen de sus botellas,
+                    diseñando una etiqueta especial para que cada uno refleje su personalidad.
+                    Todos los vinos que producimos desde 2011 están certificados ecológicos por lo que son todos
+                    Organic.</p>
+            </div>
+
+        </div>
+
+        <!-- ===== COLABORACIONES ===== -->
+        <section class="colaboraciones">
+
+            <h3 class="colab-title">
+                <a href="http://hirundodaurica.com/" target="_blank">
+                    Hirundo Daurica
+                </a>
+            </h3>
+
+            <div class="colab-grid">
+                <img src="img/Hirundo-Blanco.jpg" alt="Hirundo Blanco">
+                <img src="img/Hirundo-Blanco.jpg" alt="Hirundo Blanco">
+                <img src="img/Hirundo-Tinto.jpg" alt="Hirundo Tinto">
+            </div>
+
+            <h3 class="colab-title">
+                <a href="http://saltodelusero.com/" target="_blank">
+                    Salto del Usero
+                </a>
+            </h3>
+
+            <div class="colab-grid">
+                <img src="img/salto_del_usero_barrica_bodegamonastrell.jpg" alt="Salto del Usero Barrica">
+                <img src="img/salto_del_usero_bodegamonastrell.jpg" alt="Salto del Usero">
+                <img src="img/salto_del_usero_rosado_bodegamonastrell.jpg" alt="Salto del Usero Rosado">
+                <img src="img/salto_del_usero_tinto_bodegamonastrell.jpg" alt="Salto del Usero Tinto">
+            </div>
+
+        </section>
+
+    </div>
+
+    <footer>
+        © 2026 Bodega Monastrell SL. Tel:+34 648 702 412 Denominación de Origen Protegida "Bullas". Murcia, España
+    </footer>
+
+    <!-- SCRIPT CARRITO PERSISTENTE -->
+    <script>
+        // =========================
+        // CARRITO PERSISTENTE
+        // =========================
+        const CART_KEY = "bodega_monastrell_cart_v1";
+
+        function loadCart() {
+            try {
+                return JSON.parse(localStorage.getItem(CART_KEY)) || [];
+            } catch {
+                return [];
+            }
+        }
+
+        function saveCart(cart) {
+            localStorage.setItem(CART_KEY, JSON.stringify(cart));
+        }
+
+        function formatEUR(n) {
+            return Number(n).toFixed(2);
+        }
+
+        function calcTotal(cart) {
+            return cart.reduce((acc, item) => acc + item.price * item.qty, 0);
+        }
+
+        function renderCart() {
+            const cart = loadCart();
+
+            const ul = document.getElementById("cart-items");
+            const totalEl = document.getElementById("cart-total");
+
+            if (!ul || !totalEl) return;
+
+            ul.innerHTML = "";
+
+            if (cart.length === 0) {
+                ul.innerHTML = `<li class="empty">El carrito está vacío.</li>`;
+                totalEl.textContent = formatEUR(0);
+                return;
+            }
+
+            cart.forEach((item) => {
+                const li = document.createElement("li");
+                li.className = "cart-item";
+
+                li.innerHTML = `
+                    <div class="cart-item-info">
+                        <div class="cart-item-name">${item.name}</div>
+                        <div class="cart-item-meta">${formatEUR(item.price)} € x ${item.qty}</div>
+                    </div>
+
+                    <div class="cart-item-controls">
+                        <button class="qty-btn" data-action="dec" data-id="${item.id}" type="button">−</button>
+                        <button class="qty-btn" data-action="inc" data-id="${item.id}" type="button">+</button>
+                        <button class="remove-btn" data-action="remove" data-id="${item.id}" type="button">Quitar</button>
+                    </div>
+                `;
+
+                ul.appendChild(li);
+            });
+
+            totalEl.textContent = formatEUR(calcTotal(cart));
+        }
+
+        function addToCart({ id, name, price }) {
+            const cart = loadCart();
+            const existing = cart.find((p) => p.id === id);
+
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ id, name, price: Number(price), qty: 1 });
+            }
+
+            saveCart(cart);
+            renderCart();
+        }
+
+        function updateQty(id, delta) {
+            const cart = loadCart();
+            const item = cart.find((p) => p.id === id);
+            if (!item) return;
+
+            item.qty += delta;
+
+            const next = cart.filter((p) => p.id !== id || p.qty > 0);
+            saveCart(next);
+            renderCart();
+        }
+
+        function removeItem(id) {
+            const cart = loadCart().filter((p) => p.id !== id);
+            saveCart(cart);
+            renderCart();
+        }
+
+        function clearCart() {
+            saveCart([]);
+            renderCart();
+        }
+
+        function comprar() {
+            const cart = loadCart();
+
+            if (cart.length === 0) {
+                alert("La cesta está vacía 🍷");
+                return;
+            }
+
+            alert("Compra realizada con éxito 🍾\nGracias por confiar en Bodega Monastrell");
+            clearCart();
+        }
+
+        // =========================
+        // LISTENERS
+        // =========================
+        document.addEventListener("DOMContentLoaded", () => {
+            // 1) Pintar carrito desde localStorage (NO se pierde al refrescar)
+            renderCart();
+
+            // 2) Botones añadir
+            document.querySelectorAll(".add-to-cart").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    const id = btn.dataset.id;
+                    const name = btn.dataset.name;
+                    const price = btn.dataset.price;
+                    if (!id || !name || !price) return;
+
+                    addToCart({ id, name, price });
+                });
+            });
+
+            // 3) Delegación de eventos para + / - / quitar
+            const ul = document.getElementById("cart-items");
+            if (ul) {
+                ul.addEventListener("click", (e) => {
+                    const target = e.target.closest("button");
+                    if (!target) return;
+
+                    const action = target.dataset.action;
+                    const id = target.dataset.id;
+                    if (!action || !id) return;
+
+                    if (action === "inc") updateQty(id, +1);
+                    if (action === "dec") updateQty(id, -1);
+                    if (action === "remove") removeItem(id);
+                });
+            }
+
+            // 4) Vaciar
+            const clearBtn = document.getElementById("clear-cart");
+            if (clearBtn) clearBtn.addEventListener("click", clearCart);
+
+            // 5) Comprar
+            const buyBtn = document.getElementById("buy-cart");
+            if (buyBtn) buyBtn.addEventListener("click", comprar);
+        });
+    </script>
+
+</body>
+
+</html>
